@@ -16,7 +16,7 @@
 [API](./docs/react-api.md) ·
 [Changelog](./CHANGELOG.md)
 
-<a href="https://afshinhaghighat.github.io/react-seatmap-kit/"><img src="./docs/assets/hero.webp" alt="react-seatmap-kit demo site: a velvet theatre hero with a seat map illustration" width="100%" /></a>
+<a href="https://afshinhaghighat.github.io/react-seatmap-kit/"><img src="./docs/assets/hero-2026-12.webp" alt="react-seatmap-kit demo site: a velvet theatre hero with a seat map illustration" width="100%" /></a>
 
 </div>
 
@@ -47,7 +47,7 @@ Theatres, concert halls, cinemas, stadium blocks and any reserved-seating checko
 **Out of scope for this package:** live seat holds, payment and booking confirmation. Those belong to your backend. The kit gives you the selected seat IDs to send to it.
 
 <p align="center">
-  <img src="./docs/assets/checkout.webp" alt="Desktop checkout: seat map and list side by side, a sold seat flagged in red with a banner, and an inspector panel showing the event log" width="74%" />
+  <img src="./docs/assets/checkout-2026-12.webp" alt="Desktop checkout: seat map and list side by side, a sold seat flagged in red with a banner, and an inspector panel showing the event log" width="74%" />
   &nbsp;
   <img src="./docs/assets/mobile.webp" alt="Mobile layout at 390px wide with a Map/List toggle" width="22%" />
 </p>
