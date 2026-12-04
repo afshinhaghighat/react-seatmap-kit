@@ -4,11 +4,10 @@
 
 **An accessible, zoomable SVG theatre seat picker for React ticketing flows.**
 
-[![npm](https://img.shields.io/npm/v/react-seatmap-kit?color=4a1235&label=npm)](https://www.npmjs.com/package/react-seatmap-kit)
 [![CI](https://github.com/afshinhaghighat/react-seatmap-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/afshinhaghighat/react-seatmap-kit/actions/workflows/ci.yml)
-[![bundle size](https://img.shields.io/bundlephobia/minzip/react-seatmap-kit?label=gzip)](https://bundlephobia.com/package/react-seatmap-kit)
+[![Pages](https://github.com/afshinhaghighat/react-seatmap-kit/actions/workflows/pages.yml/badge.svg)](https://afshinhaghighat.github.io/react-seatmap-kit/)
 [![types](https://img.shields.io/badge/types-TypeScript-3178c6)](./src/types.ts)
-[![license](https://img.shields.io/badge/license-MIT-e3b04b)](./LICENSE)
+[![license](https://img.shields.io/github/license/afshinhaghighat/react-seatmap-kit?color=e3b04b)](./LICENSE)
 
 [**Live demo**](https://afshinhaghighat.github.io/react-seatmap-kit/) ·
 [Docs](#documentation) ·
