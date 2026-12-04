@@ -21,7 +21,7 @@
   --radius: 16px;
   --font-display: 'Playfair Display', Georgia, serif;
   --font-body: 'Inter', 'Roboto', system-ui, sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; /* system monospace, no web font */
   color-scheme: light;
 }
 :root[data-theme='dark'] {
