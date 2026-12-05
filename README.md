@@ -15,7 +15,7 @@
 [API](./docs/react-api.md) ·
 [Changelog](./CHANGELOG.md)
 
-<a href="https://afshinhaghighat.github.io/react-seatmap-kit/"><img src="./docs/assets/hero-2026-12.webp" alt="react-seatmap-kit demo site: a velvet theatre hero with a seat map illustration" width="100%" /></a>
+<a href="https://afshinhaghighat.github.io/react-seatmap-kit/"><img src="./docs/assets/hero-2026-12.webp" alt="react-seatmap-kit demo site: a crimson velvet theatre hero with a gold seat map illustration" width="100%" /></a>
 
 </div>
 
