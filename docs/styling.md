@@ -19,7 +19,7 @@ Set them on `.rsk-picker` (or on a standalone `.rsk-map`, `.rsk-list`, `.rsk-sum
 | `--rsk-surface` / `--rsk-surface-2` | `#fff` / `#f4f3f8` | Cards, buttons / subtle fills |
 | `--rsk-border` | `#d9d7e2` | Borders |
 | `--rsk-accent` / `--rsk-accent-contrast` | `#4b3fd1` / `#fff` | Active tab, selected list seat |
-| `--rsk-focus` | `#ff8a00` | Focus rings (map and list) |
+| `--rsk-focus` | `#0e7490` | Focus rings (map and list) |
 | `--rsk-radius` | `10px` | Card corners |
 | `--rsk-map-height` | `clamp(320px, 60vh, 640px)` | Maximum map height (the map keeps the venue's aspect ratio) |
 | `--rsk-map-bg` | `var(--rsk-surface-2)` | Map background (any `background` value, gradients welcome) |
@@ -28,7 +28,7 @@ Set them on `.rsk-picker` (or on a standalone `.rsk-map`, `.rsk-list`, `.rsk-sum
 | `--rsk-seat-selected-fill` / `-glyph` | accent / `#fff` | Selected seats and check mark |
 | `--rsk-seat-unavailable-fill` / `-stroke` / `-glyph` | greys | Unavailable seats and cross |
 | `--rsk-seat-invalid-fill` / `-stroke` / `-glyph` | reds | Selected-then-sold seats |
-| `--rsk-warning-bg` / `-text` / `-border` | ambers | Message area |
+| `--rsk-warning-bg` / `-text` / `-border` | yellows | Message area |
 
 ## Examples
 
@@ -48,18 +48,18 @@ Set them on `.rsk-picker` (or on a standalone `.rsk-map`, `.rsk-list`, `.rsk-sum
 
 ```css
 .velvet .rsk-picker.rsk-picker {
-  --rsk-text: #f6eaf1;
-  --rsk-surface: #2c1425;
-  --rsk-surface-2: #1b0a16;
-  --rsk-border: #4c2741;
-  --rsk-accent: #e3b04b;
-  --rsk-accent-contrast: #2a0a1f;
-  --rsk-seat-available-fill: #2c1425;
-  --rsk-seat-selected-fill: #e3b04b;
-  --rsk-seat-selected-glyph: #2a0a1f;
-  --rsk-stage-fill: #e3b04b;
-  --rsk-stage-text: #2a0a1f;
-  --rsk-map-bg: radial-gradient(ellipse at 50% 0%, #4a1a3c, #1b0a16 70%);
+  --rsk-text: #fbeef3;
+  --rsk-surface: #35132f;
+  --rsk-surface-2: #200b1c;
+  --rsk-border: #56244b;
+  --rsk-accent: #e8c547;
+  --rsk-accent-contrast: #2a0f24;
+  --rsk-seat-available-fill: #35132f;
+  --rsk-seat-selected-fill: #e8c547;
+  --rsk-seat-selected-glyph: #2a0f24;
+  --rsk-stage-fill: #b91c3c;
+  --rsk-stage-text: #fff;
+  --rsk-map-bg: radial-gradient(ellipse at 50% 0%, #5c1838, #1c0818 70%);
 }
 ```
 
