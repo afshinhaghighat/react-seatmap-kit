@@ -7,7 +7,7 @@
 [![CI](https://github.com/afshinhaghighat/react-seatmap-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/afshinhaghighat/react-seatmap-kit/actions/workflows/ci.yml)
 [![Pages](https://github.com/afshinhaghighat/react-seatmap-kit/actions/workflows/pages.yml/badge.svg)](https://afshinhaghighat.github.io/react-seatmap-kit/)
 [![types](https://img.shields.io/badge/types-TypeScript-3178c6)](./src/types.ts)
-[![license](https://img.shields.io/github/license/afshinhaghighat/react-seatmap-kit?color=e3b04b)](./LICENSE)
+[![license](https://img.shields.io/github/license/afshinhaghighat/react-seatmap-kit?color=b91c3c)](./LICENSE)
 
 [**Live demo**](https://afshinhaghighat.github.io/react-seatmap-kit/) ·
 [Docs](#documentation) ·
