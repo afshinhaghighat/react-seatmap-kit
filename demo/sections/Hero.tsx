@@ -18,8 +18,8 @@ function HeroArt() {
     <svg className="hero__art" viewBox="0 0 400 240" aria-hidden="true" focusable="false">
       <defs>
         <radialGradient id="spot" cx="50%" cy="0%" r="80%">
-          <stop offset="0%" stopColor="#ffe3a3" stopOpacity="0.55" />
-          <stop offset="100%" stopColor="#ffe3a3" stopOpacity="0" />
+          <stop offset="0%" stopColor="#fff1b8" stopOpacity="0.55" />
+          <stop offset="100%" stopColor="#fff1b8" stopOpacity="0" />
         </radialGradient>
       </defs>
       <path d="M 40 0 L 360 0 L 300 240 L 100 240 Z" fill="url(#spot)" />
