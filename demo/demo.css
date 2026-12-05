@@ -270,7 +270,7 @@ code {
   overflow: hidden;
   color: #fff;
   background:
-    radial-gradient(ellipse 70% 60% at 50% -10%, rgba(255, 236, 168, 0.2), transparent 70%),
+    radial-gradient(ellipse 70% 60% at 50% -10%, rgba(255, 236, 168, 0.14), transparent 70%),
     radial-gradient(ellipse 80% 80% at 80% 120%, rgba(185, 28, 60, 0.45), transparent 70%),
     linear-gradient(180deg, #44102f, var(--velvet-deep));
 }
@@ -328,7 +328,7 @@ code {
   margin: 0;
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: clamp(2.1rem, 4.6vw, 3.4rem);
+  font-size: clamp(2rem, 4.1vw, 3.1rem);
   line-height: 1.08;
   letter-spacing: -0.03em;
 }
@@ -1318,7 +1318,7 @@ code {
   border-radius: 20px;
   color: #fff;
   background:
-    radial-gradient(ellipse at 10% 0%, rgba(232, 197, 71, 0.3), transparent 55%),
+    radial-gradient(ellipse at 10% 0%, rgba(244, 114, 150, 0.32), transparent 55%),
     linear-gradient(135deg, var(--velvet), var(--velvet-deep));
 }
 .cta-band h3 {
