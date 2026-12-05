@@ -24,7 +24,7 @@ export const MINIMAL_JSON = JSON.stringify(minimalJson, null, 2);
 
 export const THEMES = [
   { id: 'classic', name: 'Classic', swatch: ['#ffffff', '#4b3fd1'] },
-  { id: 'velvet', name: 'Velvet', swatch: ['#2a1120', '#e3b04b'] },
+  { id: 'velvet', name: 'Velvet', swatch: ['#2a0f24', '#e8c547'] },
   { id: 'garden', name: 'Garden', swatch: ['#f4f8f2', '#1f7a4d'] },
   { id: 'contrast', name: 'High contrast', swatch: ['#ffffff', '#000000'] },
 ] as const;

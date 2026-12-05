@@ -626,31 +626,32 @@ code {
 
 /* Theme presets for the picker — CSS variables only. */
 .stage-frame.theme-velvet {
-  background: #23101d;
-  border-color: #47213a;
+  background: #2a0f24;
+  border-color: #4f1f44;
 }
 .stage-frame.theme-velvet .rsk-picker.rsk-picker {
-  --rsk-text: #f6eaf1;
-  --rsk-muted: #c9adbf;
-  --rsk-surface: #2c1425;
-  --rsk-surface-2: #1b0a16;
-  --rsk-border: #4c2741;
-  --rsk-accent: #e3b04b;
-  --rsk-accent-contrast: #2a0a1f;
-  --rsk-seat-available-fill: #2c1425;
-  --rsk-seat-available-stroke: #e3b04b;
-  --rsk-seat-selected-fill: #e3b04b;
-  --rsk-seat-selected-glyph: #2a0a1f;
-  --rsk-seat-unavailable-fill: #3a2033;
-  --rsk-seat-unavailable-stroke: #5a3450;
-  --rsk-seat-unavailable-glyph: #8f6f85;
-  --rsk-stage-fill: #e3b04b;
-  --rsk-stage-text: #2a0a1f;
-  --rsk-map-bg: radial-gradient(ellipse at 50% 0%, #4a1a3c, #1b0a16 70%);
+  --rsk-text: #fbeef3;
+  --rsk-muted: #d3b4c5;
+  --rsk-surface: #35132f;
+  --rsk-surface-2: #200b1c;
+  --rsk-border: #56244b;
+  --rsk-accent: #e8c547;
+  --rsk-accent-contrast: #2a0f24;
+  --rsk-focus: #f4e19a;
+  --rsk-seat-available-fill: #35132f;
+  --rsk-seat-available-stroke: #e8c547;
+  --rsk-seat-selected-fill: #e8c547;
+  --rsk-seat-selected-glyph: #2a0f24;
+  --rsk-seat-unavailable-fill: #451a3d;
+  --rsk-seat-unavailable-stroke: #683259;
+  --rsk-seat-unavailable-glyph: #a27c94;
+  --rsk-stage-fill: #b91c3c;
+  --rsk-stage-text: #ffffff;
+  --rsk-map-bg: radial-gradient(ellipse at 50% 0%, #5c1838, #1c0818 70%);
   --rsk-font: var(--font-body);
 }
 .stage-frame.theme-velvet .rsk-seat[data-status='available'] .rsk-seat__shape {
-  stroke: #e3b04b;
+  stroke: #e8c547;
 }
 .stage-frame.theme-garden .rsk-picker.rsk-picker {
   --rsk-text: #15301f;
