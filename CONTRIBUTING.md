@@ -25,14 +25,10 @@ npm run build && npm run smoke
   list and summary stay consistent.
 - New UI must work by keyboard and touch, and must not rely on colour alone.
   See [docs/accessibility.md](./docs/accessibility.md).
-- Add or update tests for behaviour changes, and a line under `[Unreleased]`
-  in [CHANGELOG.md](./CHANGELOG.md).
+- Add or update tests for behaviour changes.
+- Add a changeset with `npx changeset`: `patch` for fixes, docs and demo changes, `minor` for new features. Write one line for the changelog.
 - Public API changes need a docs update in `docs/react-api.md`.
 
 ## Releasing (maintainers)
 
-1. Move `[Unreleased]` entries into a new version section in `CHANGELOG.md`.
-2. `npm version <patch|minor|major>` (creates the tag).
-3. `git push --follow-tags`. The **Release** workflow publishes to npm with
-   provenance when the `NPM_TOKEN` secret is set. Or publish locally with
-   `npm publish --access public`.
+Merging to `main` keeps a **Version packages** pull request up to date; merging that pull request tags the version and publishes the GitHub Release. See [RELEASING.md](./RELEASING.md).
