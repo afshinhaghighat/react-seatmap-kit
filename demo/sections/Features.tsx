@@ -1,44 +1,45 @@
 import { StatusIcon } from 'react-seatmap-kit';
 import { SectionHeading, docs } from '../shared';
+import { Accessibility, ArrowRight, Palette, Puzzle, SlidersHorizontal, Zap, ZoomIn } from 'lucide-react';
 
 const FEATURES = [
   {
-    icon: '🎛️',
+    icon: SlidersHorizontal,
     title: 'Fully controlled',
     body: 'You own selectedSeatIds. The picker only calls onSelectionChange(nextIds), so Redux, Zustand, a server or URL state all work.',
     link: docs('docs/react-api.md'),
     linkText: 'React API',
   },
   {
-    icon: '♿',
+    icon: Accessibility,
     title: 'Accessible by default',
     body: 'A native-button list mirrors the map. Roving tabindex, arrow keys, Enter/Space, full seat labels and a live region for every change.',
     link: docs('docs/accessibility.md'),
     linkText: 'Accessibility guide',
   },
   {
-    icon: '🤏',
+    icon: ZoomIn,
     title: 'Touch-first zoom',
     body: 'd3-zoom handles pinch, drag and Ctrl/⌘ + wheel. A drag never selects a seat and a tap selects exactly one. Plain wheel still scrolls the page.',
     link: docs('docs/decisions/0001-d3-owns-viewport-gestures.md'),
     linkText: 'Why D3 owns gestures',
   },
   {
-    icon: '⚡',
+    icon: Zap,
     title: 'Live availability',
     body: 'Availability is a separate feed. When a selected seat sells, the picker flags it in both views and fires onSelectionInvalidated. You decide how to reconcile.',
     link: docs('docs/react-api.md#event-contract'),
     linkText: 'Event contract',
   },
   {
-    icon: '🎨',
+    icon: Palette,
     title: 'Theme with CSS variables',
     body: 'Every colour, radius and size is a --rsk-* custom property, and each seat exposes data-status for deeper styling. Dark mode included.',
     link: docs('docs/styling.md'),
     linkText: 'Styling hooks',
   },
   {
-    icon: '🧩',
+    icon: Puzzle,
     title: 'Typed core and parts',
     body: 'Use the all-in-one <SeatPicker>, compose SeatMap, SeatList and SelectionSummary, or run the framework-free core on a server.',
     link: docs('docs/venue-schema.md'),
@@ -57,11 +58,13 @@ export function Features() {
         {FEATURES.map((f) => (
           <li key={f.title} className="feature">
             <span className="feature__icon" aria-hidden="true">
-              {f.icon}
+              <f.icon size={22} strokeWidth={1.8} />
             </span>
             <h3>{f.title}</h3>
             <p>{f.body}</p>
-            <a href={f.link}>{f.linkText} →</a>
+            <a href={f.link}>
+              {f.linkText} <ArrowRight size={14} aria-hidden />
+            </a>
           </li>
         ))}
       </ul>

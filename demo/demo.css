@@ -1088,7 +1088,7 @@ code {
   height: 44px;
   border-radius: 12px;
   background: var(--paper-2);
-  font-size: 1.3rem;
+  color: var(--link);
 }
 .feature h3 {
   margin: 12px 0 6px;
@@ -1101,6 +1101,9 @@ code {
   font-size: 0.9375rem;
 }
 .feature a {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   font-size: 0.875rem;
   font-weight: 600;
 }
