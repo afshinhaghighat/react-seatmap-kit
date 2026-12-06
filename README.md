@@ -7,7 +7,7 @@
 [![CI](https://github.com/afshinhaghighat/react-seatmap-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/afshinhaghighat/react-seatmap-kit/actions/workflows/ci.yml)
 [![Pages](https://github.com/afshinhaghighat/react-seatmap-kit/actions/workflows/pages.yml/badge.svg)](https://afshinhaghighat.github.io/react-seatmap-kit/)
 [![types](https://img.shields.io/badge/types-TypeScript-3178c6)](./src/types.ts)
-[![license](https://img.shields.io/github/license/afshinhaghighat/react-seatmap-kit?color=e3b04b)](./LICENSE)
+[![license](https://img.shields.io/github/license/afshinhaghighat/react-seatmap-kit?color=b91c3c)](./LICENSE)
 
 [**Live demo**](https://afshinhaghighat.github.io/react-seatmap-kit/) ·
 [Docs](#documentation) ·
@@ -15,7 +15,7 @@
 [API](./docs/react-api.md) ·
 [Changelog](./CHANGELOG.md)
 
-<a href="https://afshinhaghighat.github.io/react-seatmap-kit/"><img src="./docs/assets/hero-2026-12.webp" alt="react-seatmap-kit demo site: a velvet theatre hero with a seat map illustration" width="100%" /></a>
+<a href="https://afshinhaghighat.github.io/react-seatmap-kit/"><img src="./docs/assets/hero-2026-12.webp" alt="react-seatmap-kit demo site: a crimson velvet theatre hero with a gold seat map illustration" width="100%" /></a>
 
 </div>
 

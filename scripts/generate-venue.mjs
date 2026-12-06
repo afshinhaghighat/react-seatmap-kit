@@ -18,7 +18,7 @@ const priceTiers = [
   { id: 'premium', name: 'Premium', priceMinor: 6500, color: '#7a3ff2' },
   { id: 'standard', name: 'Standard', priceMinor: 4500, color: '#2f6fdf' },
   { id: 'value', name: 'Value', priceMinor: 2500, color: '#13866f' },
-  { id: 'restricted', name: 'Restricted view', priceMinor: 1500, color: '#b4570b' },
+  { id: 'restricted', name: 'Restricted view', priceMinor: 1500, color: '#64748b' },
 ];
 
 const ROW_LETTERS = 'ABCDEFGHJKLMNOPQRSTUVWXYZ'; // theatres skip "I"

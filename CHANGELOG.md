@@ -7,6 +7,13 @@ changes, not dependency age.
 
 ## [Unreleased]
 
+### Changed
+
+- Demo: refreshed color palette and typography (crimson, plum and seat gold with
+  Montserrat headings).
+- Default theme: the focus ring is now cyan (`#0e7490`) and the message area
+  uses a yellow warning palette.
+
 ## [0.1.0] - 2026-12-03
 
 First public release.
