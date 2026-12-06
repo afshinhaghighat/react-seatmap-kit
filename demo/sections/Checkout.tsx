@@ -10,7 +10,7 @@ import {
 } from 'react-seatmap-kit';
 import { seedAvailability, simulateUpdate } from '../availability';
 import { CodeBlock, INDEXES, SectionHeading, THEMES, VENUES, type ThemeId, type VenueKey } from '../shared';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, Zap } from 'lucide-react';
 
 type LogEntry = { id: number; time: string; name: string; detail: string; tone: 'change' | 'invalid' | 'reject' | 'feed' };
 
@@ -222,7 +222,7 @@ function Checkout({ venue, availability }) {
               <fieldset className="control">
                 <legend>Availability feed</legend>
                 <button type="button" className="btn btn--accent btn--block" onClick={simulate} data-testid="simulate-update">
-                  ⚡ Simulate availability update
+                  <Zap size={16} aria-hidden /> Simulate availability update
                 </button>
                 <button
                   type="button"
