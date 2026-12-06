@@ -1360,3 +1360,11 @@ code {
 .rsk-picker {
   font-family: var(--font-body);
 }
+
+.icon-link,
+.lab__status strong,
+.copy-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}

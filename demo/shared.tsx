@@ -2,6 +2,7 @@ import { useState, type ReactNode } from 'react';
 import { indexVenue, validateVenue, type Venue } from 'react-seatmap-kit';
 import lyricJson from '../examples/venues/lyric-theatre.json';
 import minimalJson from '../examples/venues/minimal.json';
+import { Check } from 'lucide-react';
 
 export const REPO = 'https://github.com/afshinhaghighat/react-seatmap-kit';
 export const NPM = 'https://www.npmjs.com/package/react-seatmap-kit';
@@ -47,7 +48,13 @@ export function CopyButton({ text, label = 'Copy' }: { text: string; label?: str
       }}
       aria-label={copied ? 'Copied' : `${label} to clipboard`}
     >
-      {copied ? 'Copied ✓' : label}
+      {copied ? (
+        <>
+          Copied <Check size={14} strokeWidth={2.5} aria-hidden />
+        </>
+      ) : (
+        label
+      )}
     </button>
   );
 }

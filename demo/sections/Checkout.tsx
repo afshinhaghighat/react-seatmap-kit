@@ -10,6 +10,7 @@ import {
 } from 'react-seatmap-kit';
 import { seedAvailability, simulateUpdate } from '../availability';
 import { CodeBlock, INDEXES, SectionHeading, THEMES, VENUES, type ThemeId, type VenueKey } from '../shared';
+import { ArrowLeft } from 'lucide-react';
 
 type LogEntry = { id: number; time: string; name: string; detail: string; tone: 'change' | 'invalid' | 'reject' | 'feed' };
 
@@ -347,7 +348,7 @@ function Checkout({ venue, availability }) {
               the library.
             </p>
             <button type="button" className="btn" onClick={() => setStep('choose')}>
-              ← Back to seats
+              <ArrowLeft size={16} aria-hidden /> Back to seats
             </button>
           </div>
         </div>

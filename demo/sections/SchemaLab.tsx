@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { SeatPicker, validateVenue, type AvailabilityBySeatId } from 'react-seatmap-kit';
 import { MINIMAL_JSON, SectionHeading, docs } from '../shared';
+import { ArrowRight, CircleCheck, CircleX } from 'lucide-react';
 
 const BROKEN = MINIMAL_JSON.replace('"main-A-2"', '"main-A-1"').replace('"priceMinor": 2500', '"priceMinor": 25.5');
 
@@ -63,7 +64,9 @@ export function SchemaLab() {
               </>
             ) : result?.ok ? (
               <>
-                <strong>✓ Valid venue</strong>
+                <strong>
+                  <CircleCheck size={16} aria-hidden /> Valid venue
+                </strong>
                 <span>
                   {result.venue.sections.length} section · {seatCount} seats · {result.venue.currency}
                 </span>
@@ -71,7 +74,7 @@ export function SchemaLab() {
             ) : (
               <>
                 <strong>
-                  ✕ {result?.issues.length} {result?.issues.length === 1 ? 'problem' : 'problems'}
+                  <CircleX size={16} aria-hidden /> {result?.issues.length} {result?.issues.length === 1 ? 'problem' : 'problems'}
                 </strong>
                 <ul>
                   {result?.issues.map((i, n) => (
@@ -97,7 +100,9 @@ export function SchemaLab() {
               />
             </div>
           )}
-          <a href={docs('docs/venue-schema.md')}>Full schema reference →</a>
+          <a className="icon-link" href={docs('docs/venue-schema.md')}>
+            Full schema reference <ArrowRight size={14} aria-hidden />
+          </a>
         </div>
       </div>
     </section>
