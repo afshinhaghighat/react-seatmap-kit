@@ -11,6 +11,7 @@ changes, not dependency age.
 
 - Demo: refreshed color palette and typography (crimson, plum and seat gold with
   Montserrat headings).
+- Demo: icons now come from Lucide.
 - Default theme: the focus ring is now cyan (`#0e7490`) and the message area
   uses a yellow warning palette.
 

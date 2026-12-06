@@ -230,6 +230,10 @@ Regenerate the demo venue with `node scripts/generate-venue.mjs > examples/venue
 
 Issues and pull requests are welcome. See [CONTRIBUTING.md](./CONTRIBUTING.md).
 
+## Credits
+
+The demo's icons come from [Lucide](https://lucide.dev) (ISC).
+
 ## License
 
 [MIT](./LICENSE) © [Afshin Haghighatnia](https://afshin.dev)

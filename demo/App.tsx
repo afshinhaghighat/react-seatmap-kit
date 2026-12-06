@@ -71,7 +71,7 @@ export function App() {
         </p>
         <p>
           <a href={REPO}>GitHub</a> · <a href={NPM}>npm</a> · <a href={docs('CHANGELOG.md')}>Changelog</a> ·{' '}
-          <a href={docs('docs/accessibility.md')}>Accessibility</a>
+          <a href={docs('docs/accessibility.md')}>Accessibility</a> · Icons by <a href="https://lucide.dev">Lucide</a>
         </p>
         <p className="footer__fine">The Lyric Theatre and The Glass Orchard are fictional.</p>
       </footer>
