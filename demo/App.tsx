@@ -5,6 +5,7 @@ import { Hero } from './sections/Hero';
 import { Quickstart } from './sections/Quickstart';
 import { SchemaLab } from './sections/SchemaLab';
 import { NPM, REPO, docs } from './shared';
+import { Moon, Sun } from 'lucide-react';
 
 export function App() {
   const [dark, setDark] = useState(() => {
@@ -44,7 +45,7 @@ export function App() {
         </nav>
         <div className="topbar__actions">
           <button type="button" className="icon-btn" onClick={() => setDark((d) => !d)} aria-label={dark ? 'Switch to light mode' : 'Switch to dark mode'} aria-pressed={dark}>
-            {dark ? '☀︎' : '☾'}
+            {dark ? <Sun size={18} aria-hidden /> : <Moon size={18} aria-hidden />}
           </button>
           <a className="icon-btn" href={REPO} aria-label="GitHub repository">
             <svg viewBox="0 0 16 16" width="18" height="18" aria-hidden="true">
