@@ -1,6 +1,6 @@
 {
   "name": "react-seatmap-kit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Accessible, zoomable SVG theatre seat picker for React ticketing flows. Controlled selection, synchronized list view, D3-powered pan and zoom.",
   "keywords": [
     "react",
