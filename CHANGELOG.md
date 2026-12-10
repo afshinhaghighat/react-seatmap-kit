@@ -1,20 +1,8 @@
 # Changelog
 
-All notable changes to this project are documented here. The format follows
-[Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses
-[Semantic Versioning](https://semver.org/). Version numbers describe public API
-changes, not dependency age.
+All notable changes to this project are recorded here, one entry per release. Versions follow [Semantic Versioning](https://semver.org): fixes are patch releases and new features are minor releases. While the version is 0.x, breaking changes bump the minor version and are marked **Breaking:**. How releases are made is described in [RELEASING.md](RELEASING.md).
 
-## [Unreleased]
-
-### Changed
-
-- Demo: refreshed color palette and typography (crimson, plum and seat gold with
-  Montserrat headings).
-- Default theme: the focus ring is now cyan (`#0e7490`) and the message area
-  uses a yellow warning palette.
-
-## [0.1.0] - 2026-12-03
+## [0.1.0](https://github.com/afshinhaghighat/react-seatmap-kit/releases/tag/v0.1.0) - 2026-12-03
 
 First public release.
 
@@ -45,6 +33,3 @@ First public release.
   styling, testing, and ADR 0001 on D3 viewport ownership.
 - Demo site on GitHub Pages with a full theatre checkout, live inspector and
   schema lab.
-
-[Unreleased]: https://github.com/afshinhaghighat/react-seatmap-kit/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/afshinhaghighat/react-seatmap-kit/releases/tag/v0.1.0
